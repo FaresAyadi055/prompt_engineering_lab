@@ -1,0 +1,10 @@
+google-generativeai>=0.7
+groq>=0.9
+huggingface-hub>=0.22
+datasets>=2.18
+scipy
+numpy
+pandas
+matplotlib
+tqdm
+python-dotenv
